@@ -1,0 +1,58 @@
+# Privacy Policy
+
+**FreqOut**
+Last updated: April 28, 2026
+
+FreqOut ("the app") is operated as a sole proprietorship by Zach Martin. This policy explains what information the app collects, how it is used, and your choices.
+
+---
+
+## Information Collected and How It Is Used
+
+### Location
+FreqOut requests access to your location to display radio stations near you and local weather conditions. Your location is used on-device to determine your region and is not stored on any server or shared with third parties.
+
+### Microphone
+FreqOut requests access to your microphone solely to identify songs playing around you using Apple's Shazam framework. Audio is processed by Apple and is subject to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). FreqOut does not record, store, or transmit your audio.
+
+### Play History and Preferences
+Your station favorites, listening preferences, nicknames, and play history are stored locally on your device and optionally synced across your own devices via iCloud. This data never leaves your Apple account.
+
+### Last.fm (Optional)
+If you choose to connect a Last.fm account, FreqOut sends song metadata (artist and track name) to Last.fm to update your listening history. This is entirely optional and can be disconnected at any time in the app's settings. Last.fm's data practices are governed by the [Last.fm Privacy Policy](https://www.last.fm/legal/privacy).
+
+### Apple Music (Optional)
+If you choose to add a song to your Apple Music library, FreqOut requests authorization to write to your library. No music data is read from your library. This action is performed on your device through Apple's MediaPlayer framework.
+
+### Station Data
+FreqOut fetches radio station information from a backend database (Supabase). Requests to this service do not include personal information. No account or login is required to use the app.
+
+---
+
+## Information Not Collected
+
+FreqOut does not:
+- Create user accounts or collect your name, email address, or any personally identifying information
+- Track your behavior across other apps or websites
+- Serve advertisements
+- Sell, rent, or share your data with third parties for marketing purposes
+
+---
+
+## Children's Privacy
+
+FreqOut is not directed at children under the age of 13 and does not knowingly collect information from children.
+
+---
+
+## Changes to This Policy
+
+This policy may be updated from time to time. The date at the top of this page reflects the most recent revision. Continued use of the app after changes constitutes acceptance of the updated policy.
+
+---
+
+## Contact
+
+If you have questions about this privacy policy, you can reach us at:
+
+**https://www.reddit.com/r/FreqOut**
